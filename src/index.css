@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Oswald', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --color-brand-black: #050505;
+  --color-brand-dark: #0a0a0a;
+  --color-brand-charcoal: #141414;
+  --color-brand-orange: #f97316;
+  --color-brand-orange-dark: #ea580c;
+  --color-brand-orange-light: #fb923c;
+  --color-brand-white: #f8fafc;
+  --color-brand-gray: #a1a1aa;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-brand-black);
+  color: var(--color-brand-white);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--color-brand-dark); }
+::-webkit-scrollbar-thumb { background: var(--color-brand-orange-dark); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-brand-orange); }
+
+.glow-orange { box-shadow: 0 0 40px rgba(249, 115, 22, 0.15); }
+.text-glow { text-shadow: 0 0 30px rgba(249, 115, 22, 0.3); }
+
+.pitch-bg {
+  background-image:
+    linear-gradient(rgba(249, 115, 22, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(249, 115, 22, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
